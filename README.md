@@ -4,7 +4,7 @@
 
 Previously Orbit. Current builds use `com.tiniflegar.yorulune`. Devices running the legacy `com.aistudio.orbitproductivity.vxqpmr` package install this build separately. Export a full JSON backup in the legacy app, then import it in Yorulune to transfer supported records.
 
-**Production status: BLOCKED.** This repository contains source and review materials. No Android/Play release is implied. Branding clearance, owner signing identity, Console/health declarations and broader stability, physical-device, minimum-API and accessibility checks remain open.
+**Play status (2 December 2026).** Version 1.0 (code 1) is available on the closed Alpha track for `com.tiniflegar.yorulune`. Play Console shows one opted-in tester. Production access requires at least 12 testers opted in for 14 days. The local candidate's upload-key acceptance and physical-device upgrade are still unverified.
 
 ## Review
 
