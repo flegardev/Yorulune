@@ -1,4 +1,14 @@
-# Yorulune — provisional Kissaten edition
+# Yorulune
+
+An Android planning and reminder app in the Kissaten family.
+
+[Screenshots](verification/GALLERY.html) · [Build guide](#build-locally) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+The public branch documents the provisional release checkpoint and its migration from Orbit. The emulator report records what was exercised at that checkpoint. Check the specific store version when referring to features distributed through Play.
+
+Source entry points are organized in `app`, `verification`. See [security reporting](SECURITY.md) for sensitive findings.
 
 **13 November release preparation:** [current readiness, checks and owner actions](play-launch/RELEASE_READINESS.md). [Public privacy policy](https://hydronudge-privacy.vercel.app/yorulune/). Production remains blocked; the older verification figures below describe the earlier source checkpoint.
 
